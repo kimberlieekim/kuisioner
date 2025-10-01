@@ -7,6 +7,12 @@
         <style>
             body {
                 font-family: Arial, Helvetica, sans-serif;
+                background: var(--bg);
+                min-height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 0;
             }
 
             #options button {
@@ -22,7 +28,7 @@
             }
 
             #options button:hover {
-                background-color: #283796;
+                background-color: white;
             }
 
             .correct {
@@ -32,12 +38,57 @@
             .wrong {
                 background: lightcoral !important;
             }
+
+            :root{
+                --bg:#f6f8fb;
+                --card:#ffffff;
+                --accent:#2563eb;
+                --correct:#16a34a;
+                --wrong:#dc2626
+            }
+
+            .container {
+                width: 100%;
+                max-width: 900px;
+            }
+
+            .card {
+                background: var(--card);
+                border-radius: 12px;
+                padding: 10px;
+                box-shadow: 0 6px 20px rgba(20,20,40,0.08);
+                text-align: center;
+            }
+
+            h1{
+                margin:0 0 8px;
+                font-size:20px
+            }
+            
+            .meta{
+                color:#6b7280;
+                font-size:13px;
+                margin-bottom:16px
+            }
+            
+            
+
         </style>
     </head>
     <body>
-        <h2 id="question"></h2>
-        <div id="options"></div>
-        <button id="next-btn">Next</button>
+        <div class="container">
+            <div class="card">
+                <h1>Quiz Dimulai</h1>
+                <div class="meta">Pilih jawaban, dan langsung akan muncul apakah benar atau salah.</div>
+
+                <!--pertanyaan-->
+                <div id="question"></div>
+                <div id="options"></div>
+                <button id="next-btn">Next</button>
+            </div>
+        </div>
+
+        
 
         <script>
             let questions = [];
