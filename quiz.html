@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quiz</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            #options button {
+                display: block;
+                margin: 10px auto;
+                padding: 10px;
+                width: 300px;
+                font-size: 16px;
+                cursor: pointer;
+                border-radius: 8px;
+                border: 1px solid #ccc;
+                transition: 0.2s;
+            }
+
+            #options button:hover {
+                background-color: #283796;
+            }
+
+            .correct {
+                background: lightgreen !important;
+            }
+
+            .wrong {
+                background: lightcoral !important;
+            }
+        </style>
+    </head>
+    <body>
+        <h2 id="question"></h2>
+        <div id="options"></div>
+        <button id="next-btn">Next</button>
+
+        <script>
+            let questions = [];
+            let currentIndex = 0;
+
+            //file JSON
+            fetch("kuisioner.json")
+            .then(res => res.json())
+            .then(data => {
+                questions = data;
+                showQuestion();
+            });
+
+            function showQuestion() {
+                const q = questions[currentIndex];
+                document.getElementById("question").innerText = q.no + ". " + q.question;
+
+                const optionsDiv = document.getElementById("options");
+                optionsDiv.innerHTML = "";
+
+                //pilihan a-d
+                ["a", "b", "c", "d"].forEach(letter => {
+                    const btn = document.createElement("button");
+                    btn.innerText = letter.toUpperCase() + ". " + q[letter];
+                    btn.onclick = () => checkAnswer(btn, letter, q.answer);
+                    optionsDiv.appendChild(btn);
+                });
+            }
+
+            function checkAnswer(button, chosen, correct) {
+                if (chosen === correct) {
+                    button.classList.add("correct");
+                } else {
+                    button.classList.add("wrong");
+                    //highlight jawaban benar
+                    document.querySelectorAll("#options button").forEach(b => {
+                        if (b.innerText.startsWith(correct.toUpperCase() + ".")) {
+                            b.classList.add("correct");
+                        }
+                    });
+                }
+                //disable tombol biar ga bisa di klik ulang
+                document.querySelectorAll("#options button").forEach(b => b.disabled = true);
+            }
+
+            document.getElementById("next-btn").addEventListener("click", () => {
+                currentIndex++;
+                if (currentIndex < questions.length) {
+                    showQuestion();
+                } else {
+                    alert("Quiz Selesaii!");
+                }
+            });
+        </script>
+    </body>

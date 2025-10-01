@@ -1,0 +1,902 @@
+[
+  {
+    "no": 1,
+    "question": "Berikut yang merupakan faktor-faktor RBS Manajer Investasi adalah:",
+    "a": "Good Corporate Governance, Risiko inheren, penerapan APU-PPT, Rentabilitas",
+    "b": "Rentabilitas, Penerapan APU-PPT, Good Corporate Governance, Permodalan",
+    "c": "Risiko inheren, Rentabilitas, penerapan APU-PPT, Permodalan",
+    "d": "Risiko inheren, Good Corporate Governance, Rentabilitas, Permodalan",
+    "answer": "d"
+  },
+  {
+    "no": 2,
+    "question": "Salah satu transaksi yang dilarang dalam pasar modal syariah adalah",
+    "a": "Jual beli saham syariah",
+    "b": "Penerbitan sukuk",
+    "c": "Penawaran umum",
+    "d": "Short selling",
+    "answer": "d"
+  },
+  {
+    "no": 3,
+    "question": "Yang termasuk jenis Efek adalah",
+    "a": "Investasi surat tanah",
+    "b": "Gadai emas",
+    "c": "Saham dan waran",
+    "d": "Polis asuransi",
+    "answer": "c"
+  },
+  {
+    "no": 4,
+    "question": "Selain terkait pengembangan sistem informasi di bidang PMDK, Deputi Direktur\nPengembangan Sistem Informasi juga memiliki tugas pokok lainnya, yakni terkait:",
+    "a": "Melaksanakan diseminasi informasi hasil surveillance, stress test dan protokol",
+    "b": "Melakukan pelayanan, diseminasi informasi pengawasan PMDK",
+    "c": "Melakukan pengembangan protokol manajemen krisis dan menyusun rekomendasi",
+    "d": "Melaksanakan Sosialisasi, Edukasi, Publikasi, dan/atau Diseminasi Informasi dan\nKebijakan PMDK",
+    "answer": "d"
+  },
+  {
+    "no": 5,
+    "question": "Sesuai UUP2SK dan POJK No.14 tahun 2023 Unit Karbon digolongkan sebagai",
+    "a": "Emisi",
+    "b": "Komoditas",
+    "c": "Gas Rumah Kaca",
+    "d": "Efek",
+    "answer": "d"
+  },
+  {
+    "no": 6,
+    "question": "Produk pasar modal syariah yang underlying-nya berupa aset adalah",
+    "a": "Reksa dana pasar uang",
+    "b": "SCF",
+    "c": "Saham",
+    "d": "Sukuk",
+    "answer": "d"
+  },
+  {
+    "no": 7,
+    "question": "Produk derivatif dengan underlying SBN dikenal sebagai",
+    "a": "KBSUN",
+    "b": "SUN Retail",
+    "c": "ORI",
+    "d": "ETF",
+    "answer": "a"
+  },
+  {
+    "no": 8,
+    "question": "Manakah yang merupakan isi laporan berkala EBUS LSK?",
+    "a": "Budaya keberlanjutan",
+    "b": "Realisasi penggunaan dana",
+    "c": "Tata kelola perusahaan",
+    "d": "Strategi keberlanjutan",
+    "answer": "b"
+  },
+  {
+    "no": 9,
+    "question": "Berikut adalah profesi penunjang sektor keuangan, kecuali",
+    "a": "Ahli Syariah Pasar Modal",
+    "b": "Akuntan Publik",
+    "c": "Notaris",
+    "d": "Penilai Publik",
+    "answer": "a"
+  },
+  {
+    "no": 10,
+    "question": "Manakah dasar hukum yang menjadi latar belakang penetapan kewenangan\nkepada OJK untuk mengatur perdagangan sekunder",
+    "a": "UU No.7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan",
+    "b": "Peraturan Presiden No. 98 Tahun 2021 tentang Nilai Ekonomi Karbon",
+    "c": "UU No. 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (P2SK)",
+    "d": "Peraturan Menteri LHK No.21 Tahun 2022 tentang Tata Laksana Penerapan Nilai",
+    "answer": "c"
+  },
+  {
+    "no": 11,
+    "question": "EBUS LSK yang tidak lagi memenuhi ketentuan untuk tetap menjadi EBUS LSK\nmaka harus melakukan perubahan status dan mengajukan buyback atau kenaikan\nkupon. Berikut merupakan salah satu ketentuan buyback EBUS LSK:",
+    "a": "Pelaksanaan pembelian kembali paling lambat 3 bulan setelah emiten mengumumkan\nkepada publik terkait perubahan status EBUS LSK",
+    "b": "Pelaksanaan pembelian kembali paling lambat 6 bulan setelah permintaan disampaikan",
+    "c": "Pelaksanaan pembelian kembali paling lambat 3 bulan setelah permintaan disampaikan",
+    "d": "Pelaksanaan pembelian kembali paling lambat 6 bulan setelah emiten mengumumkan kepada publik terkait perubahan status EBUS LSK",
+    "answer": "c"
+  },
+  {
+    "no": 12,
+    "question": "Perizinan yang sudah tidak membayar pungutan adalah",
+    "a": "Biro Administrasi Efek",
+    "b": "Perusahaan Pemeringkat Efek",
+    "c": "Layanan Urun Dana",
+    "d": "Wakil Perusahaan Efek",
+    "answer": ""
+  },
+  {
+    "no": 13,
+    "question": "Manakah ketentuan yang benar terkait Emiten Penawaran Umum Bertahap\n(PUB)?",
+    "a": "Emiten dapat menerbitkan Lebih dari 1 EBUS BK dengan ketentuan rencana PUB dimuat dalam lapoiran EBUS berkala pada tahun berikutnya dan seluruh persyaratan penerbitan EBUS BK telah dipenuhi pada saat mengajukan Pernyataan Pendaftaran.",
+    "b": "Emiten dapat menerbitkan Lebih dari 1 EBUS BK dengan ketentuan rencana PUB dimuat\ndalam prospektus pada saat mengajukan Pernyataan Pendaftaran dan seluruh persyaratan\npenerbitan EBUS BK telah dipenuhi pada saat mengajukan Pernyataan Pendaftaran",
+    "c": "Emiten dapat tidak dapat menerbitkan lebih dari 1 EBUS BK",
+    "d": "Emiten dapat menerbitkan Lebih dari 1 EBUS BK dengan ketentuan rencana PUB dimuat\ndalam prospektus pada saat mengajukan Pernyataan Pendaftaran dan seluruh persyaratan\npenerbitan EBUS BK telah dipenuhi pada saat penerbitan prospektus",
+    "answer": "b"
+  },
+  {
+    "no": 14,
+    "question": "Pihak yang menyelenggarakan dan menyediakan atau menggunakan Sistem Elektronik untuk mempertemukan Transaksi Efek atas Efek bersifat utang dan/atau sukuk antar pengguna jasa secara terus menerus di luar Bursa Efek adalah pengertian dari:",
+    "a": "Perusahaan Efek",
+    "b": "Penyelenggara Pasar Alternatif",
+    "c": "Bursa Efek",
+    "d": "Kustodian",
+    "answer": "b"
+  },
+  {
+    "no": 15,
+    "question": "Surat bentuk bukti pengurangan emisi oleh usaha dan/atau kegiatan yang telah\nmelalui measurement, reporting, and verification, serta tercatat dalam SRN PPI adalah",
+    "a": "Sertifikat Pengurangan Emisi GRK",
+    "b": "Sertifikat GRK Pengurangan Emisi",
+    "c": "Sertifikat Emisi Pengurangan GRK",
+    "d": "Sertifikat Pengurangan Emis",
+    "answer": "a"
+  },
+  {
+    "no": 16,
+    "question": "Unit karbon SPE GRK yang diajukan ke SRN PPI untuk digunakan dapat dikenal\ndengan istilah",
+    "a": "Buffer",
+    "b": "Surrender",
+    "c": "Retired",
+    "d": "Cancel",
+    "answer": "c"
+  },
+  {
+    "no": 17,
+    "question": "Kapan masa berlaku izin Wakil Perusahaan Efek",
+    "a": "3 Tahun sejak Tanggal surat persetujuan dan berakhir di tanggal kelahiran pemegang",
+    "b": "4 Tahun sejak Tanggal surat persetujuan dan berakhir di tanggal kelahiran pemegang",
+    "c": "3 Tahun sejak tanggal surat persetujuan pemegang izin",
+    "d": "3 Tahun sejak tanggal lahir pemegang izin",
+    "answer": "a"
+  },
+  {
+    "no": 18,
+    "question": "Berikut ini merupakan jenis Reksa Dana kecuali",
+    "a": "Reksa Dana Campuran",
+    "b": "Reksa Dana Pendapatan Tetap",
+    "c": "Reksa Dana Pasar Modal",
+    "d": "Reksa Dana Saham",
+    "answer": "c"
+  },
+  {
+    "no": 19,
+    "question": "Kriteria Efek bersifat utang tanpa Penawaran Umum adalah …",
+    "a": "Nilai penerbitan Efek bersifat utang tanpa Penawaran Umum paling sedikit Rp.10 miliar\natau kurang dari Rp.10 miliar yang penerbitannya dilakukan beberapa kali sehingga dalam\njangka waktu 1 (satu) tahun mencapai nilai paling sedikit Rp.10 miliar",
+    "b": "Nilai penerbitan Efek bersifat utang tanpa Penawaran Umum paling sedikit Rp.10 miliar",
+    "c": "Memiliki jatuh tempo lebih dari 1 (satu) tahun atau memiliki jatuh tempo kurang dari 1\ntahun",
+    "d": "Efek bersifat utang tanpa Penawaran Umum memiliki jatuh tempo lebih dari 1 (satu) atau\nmemiliki jatuh tempo tidak lebih dari 1 (satu) tahun yang tidak diawasi oleh otoritas lain",
+    "answer": "d"
+  },
+  {
+    "no": 20,
+    "question": "Securities Crowdfunding Syariah termasuk dalam kategori",
+    "a": "Kontrak derivatif",
+    "b": "Reksa dana",
+    "c": "Obligasi negara",
+    "d": "Alternatif pembiayaan syariah",
+    "answer": "d"
+  },
+  {
+    "no": 21,
+    "question": "Manakah di bawah ini yang bukan merupakan definisi orang dalam sebagaimana dimaksud dalam Pasal 95 Undang-Undang No. 8 tahun 1995 dan Pasal 97 UU No. 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan",
+    "a": "Pihak yang memiliki hubungan kerja atau kemitraan dalam kegiatan usaha dengan Emiten, antara lain hubungan nasabah, pemasok, kontraktor, pelanggan, dan kreditur",
+    "b": "Orang perseorangan yang karena kedudukan atau profesinya atau karena hubungan usahanya dengan Emiten memungkinkan orang tersebut dapat berkomunikasi dengan Emiten",
+    "c": "Pihak yang dalam waktu 6 (enam) bulan terakhir tidak lagi menjadi Direksi suatu Emiten",
+    "d": "Direksi, Komisaris, Pemegang Saham Utama Emiten",
+    "answer": "b"
+  },
+  {
+    "no": 22,
+    "question": "Dalam menganalisis keterkaitan pihak yang diduga melakukan pelanggaran, Pengawas Transaksi Efek meminta data berikut kepada Pengawas Bank OJK, kecuali",
+    "a": "Formulir pembukaan rekening efek",
+    "b": "Formulir pembukaan rekening bank",
+    "c": "Informasi penutupan rekening bank",
+    "d": "Mutasi dana rekening bank",
+    "answer": "a"
+  },
+  {
+    "no": 23,
+    "question": "Berikut merupakan bentuk KUBL, kecuali",
+    "a": "Transportasi ramah lingkungan",
+    "b": "Pencegahan dan pengendalian polusi",
+    "c": "Efisiensi energi",
+    "d": "Perumahan yang terjangkau",
+    "answer": "d"
+  },
+  {
+    "no": 24,
+    "question": "Emiten atau Perusahaan Publik mempunyai kewajiban untuk melaporkan laporan berkala maupun insidentil. Di bawah ini adalah laporan yang disampaikan secara insidentil, yaitu",
+    "a": "Laporan realisasi penggunaan dana",
+    "b": "Laporan keterbukaan informasi yang harus segera diumumkan kepada publik",
+    "c": "Laporan keuangan tahunan",
+    "d": "Laporan tahunan",
+    "answer": "b"
+  },
+  {
+    "no": 25,
+    "question": "Berapa insentif diskon atas biaya pendaftaran yang diberikan OJK bagi emiten dan penerbit yang menerbitkan EBUS BK",
+    "a": "75%",
+    "b": "10%",
+    "c": "50%",
+    "d": "25%",
+    "answer": "a"
+  },
+  {
+    "no": 26,
+    "question": "Indikator utama apa yang digunakan dalam pemantauan kondisi pasar modal?",
+    "a": "Penurunan IHSG",
+    "b": "Bid-ask spread",
+    "c": "Standar deviasi return harian IHSG",
+    "d": "Average Daily Return Market Cap",
+    "answer": "a"
+  },
+  {
+    "no": 27,
+    "question": "Ketentuan yang wajib dipenuhi oleh Direksi dan/atau Komisaris Perusahaan Efek adalah:",
+    "a": "Tidak memiliki keahlian di bidang Pasar Modal dan/atau Keuangan",
+    "b": "Anggota direksi dan Dewan Komisaris Perusahaan Efek wajib berdomisili di Indonesia",
+    "c": "Direktur Perusahaan Efek dilarang mempunyai jabatan rangkap pada Perusahaan lain",
+    "d": "Komisaris Perusahaan Efek dapat merangkap sebagai Komisaris pada perusahaan Efek",
+    "answer": "c"
+  },
+  {
+    "no": 28,
+    "question": "Unit Karbon yang penerbitannya berasal dari sertifikat kuota emisi yang ditetapkan oleh Kementerian teknis adalah",
+    "a": "PTBAE-PU",
+    "b": "SPE-GRK",
+    "c": "PTBAE",
+    "d": "Carbon Tax",
+    "answer": "a"
+  },
+  {
+    "no": 29,
+    "question": "Berdasarkan UU Nomor 8 Tahun 1995 tentang Pasar Modal (UU PM) sebagaimana telah diubah dengan UU Nomor 4 Tahun 2023 tentang Penguatan dan Pengembangan Pasar Modal (UU P2SK), Perusahaan Efek adalah pihak yang melakukan kegiatan sebagai berikut, kecuali",
+    "a": "Manajer Investasi",
+    "b": "Pemeringkat Efek",
+    "c": "Penjamin Emisi Efek",
+    "d": "Manajer Investasi",
+    "answer": "b"
+  },
+  {
+    "no": 30,
+    "question": "Dalam menganalisis data transaksi efek, untuk melihat dominasi transaksi beli dan jual suatu efek oleh suatu nasabah, Pengawas Transaksi Efek melakukan",
+    "a": "Tidak ada jawaban yang benar",
+    "b": "Pemeriksaan setempat",
+    "c": "Pemeriksaan setempat",
+    "d": "Rekapitulasi 15 nasabah terbesar transaksi beli dan jual",
+    "answer": "d"
+  },
+  {
+    "no": 31,
+    "question": "Pihak yang terlibat dalam reksa dana syariah selain investor adalah",
+    "a": "Bank Kustodian dan Perusahaan Sekuritas",
+    "b": "Perusahaan Sekuritas dan Manajer Investasi",
+    "c": "Manajer Investasi dan Bank Kustodian",
+    "d": "Emiten, Manajer Investasi dan Bank Kustodian",
+    "answer": "c"
+  },
+  {
+    "no": 32,
+    "question": "Rencana Perubahan dan hasil reviu PRE wajib disampaikan oleh Emiten kepada OJK dalam jangka waktu berapa hari?",
+    "a": "Paling lambat 14 hari sebelum penyelenggaraan RUP EBUS LSK",
+    "b": "Paling lambat 5 hari kerja setelah diperolehnya persetujuan dari pemegang EBUS LSK",
+    "c": "Paling lambat 14 hari kerja setelah diperolehnya persetujuan dari pemegang EBUS LSK",
+    "d": "Paling lambat 5 hari sebelum penyelenggaraan RUP EBUS LSK",
+    "answer": "a"
+  },
+  {
+    "no": 33,
+    "question": "Jenis produk yang terdapat dalam pasar modal syariah adalah sebagai berikut\nkecuali",
+    "a": "Deposito Syariah",
+    "b": "Sukuk",
+    "c": "Reksa Dana Syariah",
+    "d": "Surat Berharga Syariah Negara (SBSN / Sukuk Negara)",
+    "answer": "a"
+  },
+  {
+    "no": 34,
+    "question": "Data transaksi efek berikut dapat dilihat pada aplikasi Sipetro (Nasdaq), kecuali",
+    "a": "Pasar negosiasi saham",
+    "b": "Pasar reguler saham",
+    "c": "Obligasi dan sukuk korporasi",
+    "d": "Waran",
+    "answer": "c"
+  },
+  {
+    "no": 35,
+    "question": "Atas Perintah Tindakan Tertentu yang tidak dipenuhi, OJK berwenang melakukan",
+    "a": "Pemeriksaan dan perintah tertulis",
+    "b": "Pemeriksaan dan teguran tertulis",
+    "c": "Pengambilalihan kewenangan dan perintah tertulis",
+    "d": "Perintah tertulis dan teguran tertulis",
+    "answer": "a"
+  },
+  {
+    "no": 36,
+    "question": "Ruang lingkup pemeriksaan insidentil adalah pada hal sebagai berikut",
+    "a": "Aspek kredit dan operasional",
+    "b": "Aspek permasalahan yang ditimbulkan dan aspek lainnya",
+    "c": "Aspek hukum",
+    "d": "Aspek reputasi",
+    "answer": "b"
+  },
+  {
+    "no": 37,
+    "question": "Investor dapat meminta kompensasi (buyback/kenaikan kupon) pada EBUS terkait keberlanjutan jika",
+    "a": "Kegiatan yang dibiayai tidak lagi memenuhi persyaratan KUBL dan KUBS",
+    "b": "OJK mencabut izin emiten",
+    "c": "Nilai tukar rupiah melemah",
+    "d": "Emiten bangkrut",
+    "answer": "a"
+  },
+  {
+    "no": 38,
+    "question": "Berikut merupakan buku yang telah dipublikasi oleh DAIM, kecuali",
+    "a": "Roadmap Pasar Modal Indonesia 2023-2027",
+    "b": "Buku Pintar Pasar Modal",
+    "c": "Capital Market Fact Book 2023",
+    "d": "Buku Saku Pasar Modal",
+    "answer": "b"
+  },
+  {
+    "no": 39,
+    "question": "Yang merupakan tugas dari Bursa Efek, kecuali",
+    "a": "Menyediakan jasa kustodian sentral dan penyelesaian transaksi yang teratur, wajar, dan\nefisien",
+    "b": "Menyediakan infrastruktur, sarana pendukung, serta mengawasi kegiatan anggota",
+    "c": "Menyelenggarakan perdagangan Efek yang teratur, wajar dan efisien",
+    "d": "Menetapkan peraturan keanggotaan, pencatatan, perdagangan, kesepadanan efek, kliring, penyelesaian transaksi bursa, dan hal lain-lain yang berkaitan dengan aktivitas Bursa Efek",
+    "answer": "a"
+  },
+  {
+    "no": 40,
+    "question": "Berikut merupakan tahap awal dalam pelaksanaan Sosialisasi, Edukasi dan Diseminasi Informasi, kecuali",
+    "a": "Merupakan Program Kerja yang diinisiasi oleh satuan kerja terkait",
+    "b": "Disposisi pimpinan atas surat permintaan dari instansi, lembaga, dan/atau komunitas",
+    "c": "Permintaan dari stakeholders secara lisan",
+    "d": "Terdapat permintaan dari satuan kerja di internal OJK",
+    "answer": "c"
+  },
+  {
+    "no": 41,
+    "question": "Secara umum Penyusunan Rancangan Peraturan Otoritas Jasa Keuangan terdiri dari beberapa tahapan, yaitu",
+    "a": "Perencanaan – Penyusunan – Penetapan – Pengundangan dan Penyebarluasan",
+    "b": "Perencanaan – Penyusunan – Pembahasan – Penetapan – Pengundangan dan\npenyebarluasan",
+    "c": "Perencanaan – Pembahasan – Penyusunan – Penetapan – Penyebarluasan dan\nPengundangan",
+    "d": "Perencanaan – Pembahasan – Penyusunan – Penetapan – Pengundangan dan\nPenyebarluasan",
+    "answer": "b"
+  },
+  {
+    "no": 42,
+    "question": "Berikut merupakan sumber data yang diperoleh sebagai sumber data\npengawasan",
+    "a": "Data ekonomi makro",
+    "b": "Data Kementerian terkait",
+    "c": "Data kependudukan",
+    "d": "Data perizinan, data SRO, data pelaporan",
+    "answer": "d"
+  },
+  {
+    "no": 43,
+    "question": "Sanksi Administratif berupa Pencabutan Izin usaha Perusahaan Efek Daerah disampaikan Kantor OJK Koordinator kepada :",
+    "a": "Kepala Eksekutif Pengawas Pasar Modal, Keuangan Derivatif dan Bursa Karbon",
+    "b": "Departemen Pengawasan Lembaga Efek",
+    "c": "Kepala Departemen Perizinan Pasar Modal",
+    "d": "Departemen Pengawasan Pengelolaan Investasi dan Pasar Modal Regiona",
+    "answer": "a"
+  },
+  {
+    "no": 44,
+    "question": "Persyaratan Wajib yang harus dipenuhi oleh Wakil Manajer Investasi",
+    "a": "Persyaratan Integritas dan Reputasi Keuangan",
+    "b": "Persyaratan Kompetensi dan Kelayakan Keuangan",
+    "c": "Persyaratan Integritas dan Kelayakan Keuangan",
+    "d": "Persyaratan Integritas dan Kompetensi",
+    "answer": "d"
+  },
+  {
+    "no": 45,
+    "question": "Berikut ini adalah kewajiban pelaporan Emiten dan Perusahaan Publik yang\ndilakukan secara berkala, kecuali",
+    "a": "Laporan tahunan",
+    "b": "Laporan atas permohonan kepailitan",
+    "c": "Laporan keuangan tahunan",
+    "d": "Laporan realisasi penggunaan dana hasil penawaran umum",
+    "answer": "b"
+  },
+  {
+    "no": 46,
+    "question": "Manakah pernyataan yang tidak benar terkait Penyelenggara Bursa Karbon",
+    "a": "Penyelenggara Bursa Karbon harus memperoleh izin usaha dari OJK",
+    "b": "Penyelenggara Bursa Karbon dapat menyusun peraturannya sendiri setelah mendapat …",
+    "c": "Penyelenggara Bursa Karbon harus memperoleh izin usaha dari KLHK",
+    "d": "Penyelenggara Bursa Karbon memperdagangkan Unit Karbon yang terdaftar pada …",
+    "answer": "c"
+  },
+  {
+    "no": 47,
+    "question": "Perhitungan/valuasi dari Nilai Pasar Wajar Efek Saham pada portofolio Reksa\nDana menggunakan:",
+    "a": "Amortisasi",
+    "b": "Harga transaksi yang dilakukan",
+    "c": "Harga penutupan bursa",
+    "d": "Nilai nominal",
+    "answer": "c"
+  },
+  {
+    "no": 48,
+    "question": "Dalam menganalisis data transaksi efek, Pengawas Transaksi Efek melakukan\nrekapitulasi 15 nasabah terbesar transaksi beli dan jual untuk melihat",
+    "a": "Keterkaitan nasabah",
+    "b": "Motif transaksi",
+    "c": "Tidak ada jawaban yang benar",
+    "d": "Dominasi pihak bertransaksi",
+    "answer": "d"
+  },
+  {
+    "no": 49,
+    "question": "Berikut adalah aplikasi yang terkoneksi dengan DWH – Pasar Modal",
+    "a": "Aplikasi SIPO",
+    "b": "Aplikasi SLIK",
+    "c": "Aplikasi SRO (KSEI, KPEI, BEI)",
+    "d": "Aplikasi SIPENA",
+    "answer": "c"
+  },
+  {
+    "no": 50,
+    "question": "Berikut merupakan fungsi pengembangan aplikasi di DAIM, kecuali",
+    "a": "Pemanfaatan SIPM Akselerasi Pengawasan",
+    "b": "Identifikasi Kebutuhan Bisnis (Use Case Pengawasan dan Pengenaan Sanksi)",
+    "c": "Reengineering Business Process Analisis Solusi IT",
+    "d": "Melakukan perancangan infrastruktur pengadaan Teknologi",
+    "answer": "d"
+  },
+  {
+    "no": 51,
+    "question": "Apakah tindak lanjut yang dilakukan untuk Manajer Investasi yang memiliki profil\nrisiko sangat rendah?",
+    "a": "Mengundang Manajer Investasi untuk diminta keterangan",
+    "b": "Melakukan pengawasan secara off-site",
+    "c": "Dikenakan teguran",
+    "d": "Melakukan pengawasan secara on-site (pemeriksaan kepatuhan)",
+    "answer": "b"
+  },
+  {
+    "no": 52,
+    "question": "Dalam Tahapan peralihan ke OJK, produk derivatif existing",
+    "a": "Tidak dapat diperpanjang, dianggap jatuh tempo 6 bulan setelah POJK berlaku",
+    "b": "Bisa diperpanjang tanpa batas",
+    "c": "Hanya berlaku di OTC",
+    "d": "Bisa dipindahtangankan ke BI",
+    "answer": "a"
+  },
+  {
+    "no": 53,
+    "question": "Dalam persiapan melakukan Pernyataan Pendaftaran, Emiten menunjuk Profesi Penunjang Pasar Modal untuk mempersiapkan dokumen. Profesi dibawah ini yang bukan termasuk Profesi Penunjang Pasar Modal adalah…",
+    "a": "Notaris",
+    "b": "Konsultan Hukum",
+    "c": "Akuntan",
+    "d": "Wali Amanat",
+    "answer": "d"
+  },
+  {
+    "no": 54,
+    "question": "Peraturan yang mendasari Pendelegasian Wewenang Kegiatan Operasional Mengenai Perizinan dan Pengawasan Sektor Jasa Keuangan di Bidang Pengawasan Sektor Pasar Modal, Keuangan Derivatif, dan Bursa Karbon di Kantor OJK Daerah adalah:",
+    "a": "SEDK nomor 19/SEDK.02/2023 tanggal 1 September 2023",
+    "b": "KADK nomor KEP-1/D.04/2024 tanggal 8 Januari 2024",
+    "c": "KADK nomor KEP-45/D.02/2017 tanggal 13 Juni 2017",
+    "d": "PDK nomor 1/PDK.02/2023 tanggal 31 Januari 2023",
+    "answer": "b"
+  },
+  {
+    "no": 55,
+    "question": "Kontrak opsi atas efek termasuk kategori",
+    "a": "Reksa dana indeks",
+    "b": "Efek bersifat utang",
+    "c": "Saham preferen",
+    "d": "Produk derivatif keuangan",
+    "answer": "d"
+  },
+  {
+    "no": 56,
+    "question": "Salah satu perbedaan Reksa Dana Syariah dibandingkan dengan Reksa Dana Konvensional adalah Reksa Dana Syariah hanya dapat menginvestasikan dananya pada Efek",
+    "a": "Saham Syariah, Sukuk, SBSN, Instrumen Pasar Uang Syariah",
+    "b": "Saham, Sukuk, Obligasi, ETF",
+    "c": "Obligasi, SBSN, Saham Syariah, Deposito Konvensional",
+    "d": "Sukuk, ETF Syariah, Saham Syariah, Reksa Dana",
+    "answer": "a"
+  },
+  {
+    "no": 57,
+    "question": "Proses screening Daftar Efek Syariah (DES) atas laporan keuangan yang dilakukan oleh OJK adalah",
+    "a": "Tidak melakukan kegiatan usaha yang bertentangan dengan prinsip syariah, total utang berbasis bunga dibanding total aset lebih dari 45%, dan total pendapatan non halal dibandingkan dengan total pendapatan lebih dari 10%.",
+    "b": "Tidak melakukan kegiatan usaha yang bertentangan dengan prinsip syariah, total utang berbasis bunga dibanding total aset tidak lebih dari 45%, dan total pendapatan non halal dibandingkan dengan total pendapatan sama dengan 10%.",
+    "c": "Tidak melakukan kegiatan usaha yang bertentangan dengan prinsip syariah, total utang berbasis bunga dibanding total aset sama dengan 45%, dan total pendapatan non halal dibandingkan dengan total pendapatan tidak lebih dari 10%",
+    "d": "Tidak melakukan kegiatan usaha yang bertentangan dengan prinsip syariah, total utang berbasis bunga dibanding total aset tidak lebih dari 45%, dan total pendapatan non halal dibandingkan dengan total pendapatan tidak lebih dari 10%.",
+    "answer": "d"
+  },
+  {
+    "no": 58,
+    "question": "Transaksi yang mengandung unsur riba dalam PMS adalah",
+    "a": "Sukuk ijarah",
+    "b": "Trading saham syariah",
+    "c": "Rights issue syariah",
+    "d": "Transaksi marjin",
+    "answer": "d"
+  },
+  {
+    "no": 59,
+    "question": "Definisi Emiten adalah…",
+    "a": "Pihak yang melakukan Penawaran Khusus",
+    "b": "Pihak yang melakukan aksi korporasi",
+    "c": "Pihak yang melakukan Penawaran Umum",
+    "d": "Perusahaan yang telah dimiliki sekurang kurangnya oleh 300 pemegang saham",
+    "answer": "c"
+  },
+  {
+    "no": 60,
+    "question": "Mekanisme berbasis pasar untuk mengurangi emisi GRK melalui kegiatan jual beli adalah pengertian dari",
+    "a": "Bursa Karbon",
+    "b": "Pengguna Jasa Bursa Karbon",
+    "c": "Penyelenggara Bursa Karbon",
+    "d": "Perdagangan Karbon",
+    "answer": "d"
+  },
+  {
+    "no": 61,
+    "question": "Alasan untuk dilakukannya pemeriksaan insidentil antara lain adalah, kecuali",
+    "a": "Kasus yang melibatkan objek riksa",
+    "b": "Permintaan Objek Riksa",
+    "c": "Arahan Pimpinan",
+    "d": "Pengaduan Nasabah",
+    "answer": "b"
+  },
+  {
+    "no": 62,
+    "question": "Perbedaan proses Penawaran Umum yang menggunakan e-IPO dan Penawaran Umum yang tidak menggunakan e-IPO adalah …",
+    "a": "Penawaran Umum menggunakan e-IPO tidak diwajibkan menyampaikan laporan audit penjatahan kepada OJK sedangkan Penawaran Umum tidak menggunakan sistem e-IPO wajib menyampaikan laporan audit penjatahan kepada OJK",
+    "b": "Penawaran Umum menggunakan e-IPO wajib menyampaikan laporan hasil Penawaran Umum kepada OJK sedangkan Penawaran Umum tidak menggunakan e-IPO tidak wajib menyampaikan laporan hasil Penawaran Umum kepada OJK",
+    "c": "Penawaran Umum menggunakan e-IPO menyampaikan dokumen Pernyataan Pendaftaran melalui e-IPO sedangkan Penawaran Umum tidak menggunakan sistem e-IPO menyampaikan dokumen Pernyataan Pendaftaran melalui SPRINT",
+    "d": "Masa Penawaran Umum perusahaan yang menggunakan e-IPO adalah 1-5 hari kerja sedangkan Masa Penawaran Umum perusahaan yang tidak menggunakan e-IPO adalah 3-5 hari kerja",
+    "answer": "a"
+  },
+  {
+    "no": 63,
+    "question": "Peraturan Dewan Komisioner yang mengatur tentang Organisasi Otoritas Jasa Keuangan yaitu",
+    "a": "1/PDK.02/2022",
+    "b": "1/PDK.02/2023",
+    "c": "10/PDK.02/2022",
+    "d": "10/PDK.02/2023",
+    "answer": "b"
+  },
+  {
+    "no": 64,
+    "question": "Indeks syariah yang diterbitkan oleh BEI dan Masyarakat Ekonomi Syariah (MES) adalah",
+    "a": "SRI-KEHATI",
+    "b": "LQ45",
+    "c": "IDX-MES BUMN 17",
+    "d": "IDX30",
+    "answer": "c"
+  },
+  {
+    "no": 65,
+    "question": "Emiten dan Perusahaan Publik menyajikan informasi analisis dan pembahasan oleh manajemen pada",
+    "a": "Laporan tahunan",
+    "b": "Laporan realisasi penggunaan dana",
+    "c": "Laporan keuangan tengah tahunan",
+    "d": "Laporan keuangan tahunan",
+    "answer": "a"
+  },
+  {
+    "no": 66,
+    "question": "Apa nama sistem yang digunakan untuk melakukan perhitungan Risk Based Supervision (RBS) Manajer Investasi?",
+    "a": "Sistem Perizinan Terintegras",
+    "b": "Sistem Informasi Pasar Modal (SIPM)",
+    "c": "Sistem SIPEDULI",
+    "d": "Sistem Informasi Pungutan OJK",
+    "answer": "b"
+  },
+  {
+    "no": 67,
+    "question": "Salah satu aplikasi yang digunakan oleh Pengawas Transaksi Efek untuk melihat data transaksi saham dan waran adalah",
+    "a": "Penerima Laporan Transaksi Efek (PLTE) Daily Watching",
+    "b": "Microsoft Power Point",
+    "c": "Sipetro (Nasdaq)",
+    "d": "Tidak ada jawaban yang benar",
+    "answer": "c"
+  },
+  {
+    "no": 68,
+    "question": "Manakah yang termasuk tujuan dari pembinaan, pengaturan, dan pengawasan Pasar Modal sesuai Pasal 4 UUPM",
+    "a": "Mewujudkan kegiatan Pasar Modal yang lancar",
+    "b": "Mewujudkan kegiatan Pasar Modal yang efektif",
+    "c": "Mewujudkan kegiatan Pasar Modal yang aman",
+    "d": "Mewujudkan kegiatan Pasar Modal yang efisien",
+    "answer": "b"
+  },
+  {
+    "no": 69,
+    "question": "Tindak lanjut pengawasan offsite dapat dilakukan, kecuali",
+    "a": "Sanksi suspensi kegiatan",
+    "b": "Pencabutan Izin usaha karena pelanggaran UUPM",
+    "c": "Pelimpahan Keterlambatan Laporan",
+    "d": "Sanksi Administratif, seperti teguran tertulis",
+    "answer": "b"
+  },
+  {
+    "no": 70,
+    "question": "Pembayaran berbasis kinerja (result-based payment) merupakan",
+    "a": "Insentif atau pembayaran yang diperoleh dari hasil capaian pengurangan emisi GRK yang telah diverifikasi dan/atau terverifikasi dan manfaat selain karbon yang telah divalidasi",
+    "b": "Pembayaran setiap allowance yang diberikan oleh Pemerintah",
+    "c": "Pembayaran yang dilakukan atas surplus kuota dimana pemakaian allowance-nya dibawah dari batas atas yang telah ditetapkan",
+    "d": "Nilai/harga emisi karbon yang ditetapkan oleh pemerintah yang wajib dibayar oleh pihak",
+    "answer": "a"
+  },
+  {
+    "no": 71,
+    "question": "Yang merupakan peraturan terkait perizinan Manajer Investasi adalah sebagai berikut:",
+    "a": "Peraturan V.A.3",
+    "b": "Peraturan V.D.4",
+    "c": "Peraturan V.D.5",
+    "d": "Peraturan V.B.4",
+    "answer": "a"
+  },
+  {
+    "no": 72,
+    "question": "Variabel yang tidak diperhitungkan dalam penilaian risiko profesi konsultan hukum adalah",
+    "a": "Impact",
+    "b": "Pengendalian Internal",
+    "c": "Inherent Risk",
+    "d": "Kerjasama dengan kantor asing",
+    "answer": "d"
+  },
+  {
+    "no": 73,
+    "question": "Kewenangan OJK dalam Ekosistem Perdagangan Karbon di Indonesia adalah",
+    "a": "Memberikan Izin Project Developer, dan mengawasi lembaga validasi dan verifikasi",
+    "b": "Memberikan Izin Project Developer dan mengawasi Pasar Primer perdagangan karbon",
+    "c": "Memberikan Izin Penyelenggara Bursa Karbon, dan mengawasi Pasar Sekunder",
+    "d": "Mengawasi Pasar Sekunder perdagangan karbon",
+    "answer": "c"
+  },
+  {
+    "no": 74,
+    "question": "Pihak yang melakukan pengelolaan Reksa Dana adalah:",
+    "a": "Penasihat Investasi",
+    "b": "Manajer Investasi",
+    "c": "Bank Kustodian",
+    "d": "Agen Penjual Efek Reksa Dana",
+    "answer": "b"
+  },
+  {
+    "no": 75,
+    "question": "Dalam ruang lingkup perdagangan saham di Pasar Reguler, Pengawasan Transaksi Efek juga dilakukan oleh lembaga lain selain OJK sesuai fungsi dan tugasnya, kecuali",
+    "a": "PPATK",
+    "b": "KPEI",
+    "c": "BEI",
+    "d": "KSEI",
+    "answer": "a"
+  },
+  {
+    "no": 76,
+    "question": "Sesuai dengan POJK Nomor 41/POJK.04/2020 tentang Pelaksanaan Kegiatan Penawaran Umum Bersifat Ekuitas, Efek Bersifat Utang dan/atau Sukuk secara Elektronik (POJK 41/2020), Emiten wajib menggunakan system Penawaran Umum elektronik (e-IPO) kecuali bagi Emiten yang …",
+    "a": "tidak menggunakan penjamin emisi Efek dalam Penawaran Umum",
+    "b": "akan mencatatkan sahamnya di Bursa Efek Indonesia",
+    "c": "menggunakan penjamin emisi Efek dalam Penawaran Umum",
+    "d": "akan mencatatkan obligasinya di Bursa Efek Indonesia",
+    "answer": "a"
+  },
+  {
+    "no": 77,
+    "question": "Manakah yang termasuk dalam mekanisme penyelenggaraan Nilai Ekonomi Karbon di Indonesia",
+    "a": "Semua Benar",
+    "b": "Pajak Karbon",
+    "c": "Perdagangan Karbon",
+    "d": "Pembayaran Berbasis Kinerja / Result-Based Payment",
+    "answer": "a"
+  },
+  {
+    "no": 78,
+    "question": "Pernyataan yang tidak benar terkait tindak pidana pasar modal",
+    "a": "Penyidikan tindak pidana pasar modal oleh OJK tunduk kepada KUHAP",
+    "b": "Setiap terdapat bukti permulaan tindak pidana pasar modal harus diproses lebih lanjut\ndengan penyidikan",
+    "c": "Penyidik OJK memiliki kewenangan untuk menghentikan penyidikan tindak pidana sektor pasar modal yang sedang dilakukan penyidikan",
+    "d": "OJK memiliki kewenangan atas penyidikan tindak pidana sektor pasar modal berdasarkan\nUU OJK",
+    "answer": "b"
+  },
+  {
+    "no": 79,
+    "question": "Sukuk Wakaf adalah instrumen yang digunakan untuk",
+    "a": "Optimalisasi manfaat aset wakaf",
+    "b": "Likuiditas perbankan",
+    "c": "Membiayai proyek telekomunikasi",
+    "d": "Menjamin kredit konsumtif",
+    "answer": "a"
+  },
+  {
+    "no": 80,
+    "question": "Definisi Standar Akuntansi Keuangan (SAK) berdasarkan PSAK 201 dan 208, yaitu",
+    "a": "Pernyataan dan Interpretasi yang dikeluarkan oleh Dewan Standar Akuntansi Keuangan IAI dan Dewan Standar Akuntansi Syariah IAI serta peraturan regulator pasar modal untuk entitas yang berada di bawah pengawasannya",
+    "b": "Pernyataan dan Interpretasi yang dikeluarkan oleh Dewan Standar Akuntansi Keuangan IAI dan peraturan regulator pasar modal untuk entitas yang berada di bawah pengawasannya",
+    "c": "Peraturan regulator pasar modal untuk entitas yang berada di bawah pengawasannya",
+    "d": "Pernyataan dan Interpretasi yang dikeluarkan oleh Dewan Standar Akuntansi Keuangan",
+    "answer": "a"
+  },
+  {
+    "no": 81,
+    "question": "Berikut pernyataan yang benar mengenai efektifnya Pernyataan Pendaftaran (PP) dalam rangka Penawaran Umum atau Perusahaan Publik …",
+    "a": "Pernyataan Pendaftaran (PP) menjadi efektif pada hari kerja ke-20 sejak diterimanya PP atau pada tanggal yang lebih awal jika dinyatakan efektif oleh OJK",
+    "b": "Pernyataan Pendaftaran (PP) menjadi efektif pada hari kerja ke-25 sejak diterimanya PP secara lengkap atau pada tanggal yang lebih awal jika dinyatakan efektif oleh OJK.",
+    "c": "Pernyataan Pendaftaran (PP) menjadi efektif pada hari kerja ke-25 sejak diterimanya PP atau pada tanggal yang lebih awal jika dinyatakan efektif oleh OJK.",
+    "d": "Pernyataan Pendaftaran (PP) menjadi efektif pada hari kerja ke-20 sejak diterimanya PP secara lengkap atau pada tanggal yang lebih awal jika dinyatakan efektif oleh OJK",
+    "answer": "d"
+  },
+  {
+    "no": 82,
+    "question": "Daftar Efek Syariah yang diterbitkan oleh Pihak Penerbit Daftar Efek Syariah dapat memuat efek syariah yang diperdagangakan di..",
+    "a": "Luar Negeri",
+    "b": "Bursa Efek",
+    "c": "Dalam negeri",
+    "d": "Dalam dan luar negeri",
+    "answer": "a"
+  },
+  {
+    "no": 83,
+    "question": "Penilai yang terdaftar di OJK dapat memberikan jasa penilaian kepada pihak yang melakukan kegiatan di bidang pasar modal, paling lama",
+    "a": "5 tahun kumulatif",
+    "b": "5 tahun berturut-turut",
+    "c": "3 tahun berturut-turut",
+    "d": "3 tahun kumulatif",
+    "answer": "c"
+  },
+  {
+    "no": 84,
+    "question": "DES ditetapkan oleh",
+    "a": "BEI",
+    "b": "DSN MUI",
+    "c": "Bank Indonesia",
+    "d": "OJK",
+    "answer": "d"
+  },
+  {
+    "no": 85,
+    "question": "Underlying asset investasi utama dari produk Dana Investasi Real Estat (DIRE) adalah:",
+    "a": "Aset Real Estat berupa tanah secara fisik dan bangunan di atasnya, seperti mall, perkantoran, dan rumah sakit",
+    "b": "Piutang Tagihan komersial, Future Cash Flow, Future Revenue, Aset keuangan setara",
+    "c": "Aset Infrastruktur berupa fasilitas teknis, fisik, sistem, perangkat keras, dan perangkat",
+    "d": "Efek Bersifat Utang dan/atau Efek Syariah berpendapatan tetap",
+    "answer": "a"
+  },
+  {
+    "no": 86,
+    "question": "POJK yang mengatur penerbitan Efek Bersifat Utang dan Sukuk (EBUS) berlandaskan keberlanjutan adalah",
+    "a": "POJK 18/2023",
+    "b": "POJK 14/2023",
+    "c": "POJK 60/2017",
+    "d": "POJK 51/2017",
+    "answer": "a"
+  },
+  {
+    "no": 87,
+    "question": "Saham termasuk jenis Efek",
+    "a": "waran terstruktur",
+    "b": "polis asuransi",
+    "c": "Efek bersifat utang dan sukuk",
+    "d": "Efek bersifat ekuitas",
+    "answer": "d"
+  },
+  {
+    "no": 88,
+    "question": "Pada Definisi Undang-undang Pasar Modal, dokumen yang wajib disampaikan kepada Badan Pengawas Pasar Modal (sekarang OJK) oleh Emiten dalam rangka Penawaran Umum atau Perusahaan Publik adalah …",
+    "a": "Bukti penunjukkan Lembaga dan profesi penunjang pasar modal",
+    "b": "Keterbukaan Informasi",
+    "c": "Iklan Rapat Umum Pemegang Saham",
+    "d": "Pernyataan Pendaftaran",
+    "answer": "d"
+  },
+  {
+    "no": 89,
+    "question": "Berapa lama waktu pelaksanaan rencana tindak pada perubahan status EBUS LSK?",
+    "a": "1 tahun sejak hasil review",
+    "b": "1 tahun sejak diterima oleh OJK",
+    "c": "6 bulan sejak diterima oleh OJK",
+    "d": "6 bulan sejak hasil review",
+    "answer": "b"
+  },
+  {
+    "no": 90,
+    "question": "Sektor usaha yang tidak diwajibkan melakukan pengurangan emisi berdasarkan prioritas NDC Indonesia yaitu kecuali",
+    "a": "Keuangan",
+    "b": "Transportasi",
+    "c": "Perikanan",
+    "d": "Pengelolaan limbah",
+    "answer": "d"
+  },
+  {
+    "no": 91,
+    "question": "Manakah yang termasuk ruang lingkup pengawasan berdasarkan Pasal 26 angka (2) POJK 14 Tahun 2023, yaitu",
+    "a": "Penyelenggara Bursa Karbon",
+    "b": "Project Developer perdagangan karbon",
+    "c": "Sumber dana proyek perdagangan karbon",
+    "d": "Lembaga Verifikasi dan Validasi",
+    "answer": "a"
+  },
+  {
+    "no": 92,
+    "question": "Berapa minimal besar dana kelolaan Reksa Dana yang harus dipenuhi?",
+    "a": "20 miliar",
+    "b": "10 miliar",
+    "c": "25 miliar",
+    "d": "5 miliar",
+    "answer": "b"
+  },
+  {
+    "no": 93,
+    "question": "Penerapan una via principle di pasar modal yang tidak benar",
+    "a": "Pemeriksa merekomendasikan pengenaan tindakan alternatif dengan sanksi administratif atas tindak pidana pasar modal",
+    "b": "Untuk tindak pidana PM yang telah ditemukan bukti permulaan berdasarkan",
+    "c": "Merupakan penerapan konsep restorative justice system",
+    "d": "Diputuskan oleh KE Pasar Modal dan dimintakan persetujuan melalui Rapat Dewan Komisioner karena bersifat strategis",
+    "answer": "d"
+  },
+  {
+    "no": 94,
+    "question": "Berikut adalah komponen risiko kelembagaan dalam perhitungan RBS APUPPT, kecuali:",
+    "a": "Produk",
+    "b": "Struktur Kepemilikan Manajer Investasi",
+    "c": "Mekanisme Transaksi",
+    "d": "Dana kelolaan",
+    "answer": "a"
+  },
+  {
+    "no": 95,
+    "question": "Perusahaan mengajukan dokumen Pernyataan Pendaftaran kepada OJK melalui",
+    "a": "Sistem Pelaporan Emiten",
+    "b": "Sistem Perizinan dan Registrasi Terintegrasi (SPRINT)",
+    "c": "Sistem Penerimaan OJK",
+    "d": "Sistem Penawaran Umum Elektronik (e-IPO)",
+    "answer": "b"
+  },
+  {
+    "no": 96,
+    "question": "Jenis Efek Bersifat Utang dan Sukuk berlandaskan keberlanjutan yaitu, kecuali",
+    "a": "Obligasi Ritel Indonesia (ORI)",
+    "b": "Sustainability Sukuk",
+    "c": "Green Bond",
+    "d": "Sosial Bond",
+    "answer": "a"
+  },
+  {
+    "no": 97,
+    "question": "Penilaian kemampuan dan kepatutan dilakukan untuk menilai bahwa calon anggota Direksi Perusahaan Pemeringkat Efek memenuhi persyaratan sebagai berikut, kecuali",
+    "a": "Kelayakan Keuangan",
+    "b": "Reputasi Keuangan",
+    "c": "Kompetensi",
+    "d": "Integritas",
+    "answer": "a"
+  },
+  {
+    "no": 98,
+    "question": "Unit Karbon yang penerbitannya berasal dari proyek pengurangan emisi dan harus melakukan proses validasi dan verifikasi adalah",
+    "a": "SPE-GRK",
+    "b": "PTBAE-PU",
+    "c": "Carbon Tax",
+    "d": "PTBAE",
+    "answer": "a"
+  },
+  {
+    "no": 99,
+    "question": "Kegiatan jasa keuangan di sektor derivatif termasuk dalam",
+    "a": "UU Perbankan",
+    "b": "UU Perlindungan Konsumen",
+    "c": "UU Fidusia",
+    "d": "UU Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan",
+    "answer": "d"
+  },
+  {
+    "no": 100,
+    "question": "Kewenangan Kantor Non Koordinator terhadap Lembaga Jasa Keuangan Pasar Modal yang berada di wilayah kerjanya adalah:",
+    "a": "Mengenakan Sanksi Administrasi",
+    "b": "Merekomendasikan pengenaan sanksi kepada Kantor OJK Koordinator",
+    "c": "Mengenakan Perintah Tindakan Tertentu",
+    "d": "Mengenakan Perintah Tertulis",
+    "answer": "b"
+  }
+]
