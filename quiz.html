@@ -5,6 +5,14 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Quiz</title>
         <style>
+            :root{
+                --bg:#f6f8fb;
+                --card:#ffffff;
+                --accent:#2563eb;
+                --correct:#16a34a;
+                --wrong:#dc2626
+            }
+
             body {
                 font-family: Arial, Helvetica, sans-serif;
                 background: var(--bg);
@@ -19,32 +27,44 @@
                 display: block;
                 margin: 10px auto;
                 padding: 10px;
-                width: 500px;
+                width: 100%;
+                max-width: 500px;
                 font-size: 16px;
                 cursor: pointer;
                 border-radius: 8px;
                 border: 1px solid #ccc;
                 transition: 0.2s;
+                box-sizing: border-box;
+            }
+
+            #options button:disabled {
+                color: #000000;
+                opacity: 1;
+                cursor: not-allowed;
             }
 
             #options button:hover {
                 background-color: white;
             }
 
+            #next-btn, #prev-btn {
+                padding: 10px;
+                margin: 10px auto;
+                width: 100px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+            }
+
+            #next-btn:hover, #prev-btn:hover {
+                background-color: white;
+            }
+
             .correct {
-                background: lightgreen !important;
+                background: greenyellow !important;
             }
 
             .wrong {
-                background: lightcoral !important;
-            }
-
-            :root{
-                --bg:#f6f8fb;
-                --card:#ffffff;
-                --accent:#2563eb;
-                --correct:#16a34a;
-                --wrong:#dc2626
+                background: red !important;
             }
 
             .container {
@@ -72,7 +92,6 @@
             }
             
             
-
         </style>
     </head>
     <body>
@@ -84,6 +103,7 @@
                 <!--pertanyaan-->
                 <div id="question"></div>
                 <div id="options"></div>
+                <button id="prev-btn">Previous</button>
                 <button id="next-btn">Next</button>
             </div>
         </div>
@@ -142,5 +162,13 @@
                     alert("Quiz Selesaii!");
                 }
             });
+
+            document.getElementById("prev-btn").addEventListener("click", () => {
+                if (currentIndex > 0) {
+                    currentIndex--;       // mundur 1
+                    showQuestion();
+                }
+            });
+
         </script>
     </body>
